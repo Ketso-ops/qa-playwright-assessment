@@ -31,3 +31,4 @@ test('Validate login functionality on Swag Labs', async ({ page }) => {
   await page.screenshot({ path: 'screenshots/login-success.png', fullPage: true });
 
 });
+

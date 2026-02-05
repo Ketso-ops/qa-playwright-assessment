@@ -15,4 +15,5 @@ Confirm that the test files are detected by running npx playwright test --list.
 Execute the tests in headless mode using npx playwright test.
 
 Run the tests with the browser UI visible using npx playwright test --headed.
+For Example task1: npx playwright test task1_swagLabs.spec.js --headed
 
